@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Sahyadri Siri</string>
+    <string name="stream_report">Stream Report</string>
+    <string name="health_map">Health Map</string>
+    <string name="alert_feed">Alert Feed</string>
+    <string name="educational_wiki">Educational Wiki</string>
+    <string name="submit">Submit Report</string>
+    <string name="water_clarity">Water Clarity</string>
+    <string name="flow_rate">Flow Rate</string>
+    <string name="smell">Smell</string>
+    <string name="visible_pollution">Visible Pollution</string>
+    <string name="calculate_score">Calculate Water Health Score</string>
+    <string name="back">Back</string>
+    <string name="app_tagline">River Health Monitoring System</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Blue Palette -->
+    <color name="primary_deep">#0A1628</color>
+    <color name="primary_dark">#0D2137</color>
+    <color name="primary_mid">#0D47A1</color>
+    <color name="primary_blue">#1565C0</color>
+    <color name="primary_light">#1976D2</color>
+    <color name="accent_cyan">#00B0FF</color>
+    <color name="accent_teal">#00BCD4</color>
+    <color name="accent_glow">#40C4FF</color>
+
+    <!-- Status Colors -->
+    <color name="status_excellent">#00E676</color>
+    <color name="status_good">#69F0AE</color>
+    <color name="status_poor">#FFD740</color>
+    <color name="status_critical">#FF5252</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_hint">#546E7A</color>
+    <color name="text_dark">#0A1628</color>
+
+    <!-- Surface Colors -->
+    <color name="surface_card">#0F2A44</color>
+    <color name="surface_elevated">#163552</color>
+    <color name="surface_input">#1A3D5C</color>
+    <color name="divider">#1E4976</color>
+
+    <!-- Alert Colors -->
+    <color name="alert_critical">#FF5252</color>
+    <color name="alert_warning">#FFD740</color>
+    <color name="alert_info">#40C4FF</color>
+    <color name="alert_safe">#00E676</color>
+</resources>

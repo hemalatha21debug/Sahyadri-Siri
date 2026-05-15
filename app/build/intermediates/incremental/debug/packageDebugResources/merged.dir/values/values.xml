@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_cyan">#00B0FF</color>
+    <color name="accent_glow">#40C4FF</color>
+    <color name="accent_teal">#00BCD4</color>
+    <color name="alert_critical">#FF5252</color>
+    <color name="alert_info">#40C4FF</color>
+    <color name="alert_safe">#00E676</color>
+    <color name="alert_warning">#FFD740</color>
+    <color name="divider">#1E4976</color>
+    <color name="primary_blue">#1565C0</color>
+    <color name="primary_dark">#0D2137</color>
+    <color name="primary_deep">#0A1628</color>
+    <color name="primary_light">#1976D2</color>
+    <color name="primary_mid">#0D47A1</color>
+    <color name="status_critical">#FF5252</color>
+    <color name="status_excellent">#00E676</color>
+    <color name="status_good">#69F0AE</color>
+    <color name="status_poor">#FFD740</color>
+    <color name="surface_card">#0F2A44</color>
+    <color name="surface_elevated">#163552</color>
+    <color name="surface_input">#1A3D5C</color>
+    <color name="text_dark">#0A1628</color>
+    <color name="text_hint">#546E7A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <dimen name="button_radius">8dp</dimen>
+    <dimen name="card_radius">12dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_xlarge">32dp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_caption">12sp</dimen>
+    <dimen name="text_size_headline">24sp</dimen>
+    <dimen name="text_size_subtitle">16sp</dimen>
+    <dimen name="text_size_title">20sp</dimen>
+    <string name="alert_feed">Alert Feed</string>
+    <string name="app_name">Sahyadri Siri</string>
+    <string name="app_tagline">River Health Monitoring System</string>
+    <string name="back">Back</string>
+    <string name="calculate_score">Calculate Water Health Score</string>
+    <string name="educational_wiki">Educational Wiki</string>
+    <string name="flow_rate">Flow Rate</string>
+    <string name="health_map">Health Map</string>
+    <string name="smell">Smell</string>
+    <string name="stream_report">Stream Report</string>
+    <string name="submit">Submit Report</string>
+    <string name="visible_pollution">Visible Pollution</string>
+    <string name="water_clarity">Water Clarity</string>
+    <style name="CardSubtitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:layout_marginTop">4dp</item>
+    </style>
+    <style name="CardTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="DashboardButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">16dp</item>
+        <item name="android:padding">20dp</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+    <style name="SectionLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/accent_cyan</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+    <style name="Theme.SahyadriSiri" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+        <item name="android:windowBackground">@color/primary_deep</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="colorControlHighlight">#3340C4FF</item>
+    </style>
+</resources>

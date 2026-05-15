@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_bg_header_gradient.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/bg_header_gradient.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_bg_card.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_bg_map_marker.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/bg_map_marker.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/layout_activity_educational_wiki.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/layout/activity_educational_wiki.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_bg_input.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_bg_dashboard_btn.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/bg_dashboard_btn.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_bg_button_primary.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/layout_activity_stream_report.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/layout/activity_stream_report.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/layout_activity_alert_feed.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/layout/activity_alert_feed.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_bg_score_circle.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/bg_score_circle.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/layout_activity_health_map.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/layout/activity_health_map.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/drawable_bg_chip.xml.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/drawable/bg_chip.xml"
+    },
+    {
+        "merged": "com.example.sahyadrisiri.app-debug-31:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.sahyadrisiri.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.png"
+    }
+]
